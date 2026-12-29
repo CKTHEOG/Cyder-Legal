@@ -2,7 +2,7 @@
 
 Effective date: December 29, 2026
 
-Cyder is a Discord bot run by **[YOUR NAME]** ("we"). This policy explains what data Cyder handles, why, and your choices.
+Cyder is a Discord bot run by **CKTHEOG** ("we"). This policy explains what data Cyder handles, why, and your choices.
 
 ## Data we store
 
@@ -49,5 +49,5 @@ We may update this policy. The effective date above shows the latest version.
 
 ## Contact
 
-Support server: [SUPPORT SERVER LINK]
-Email: [YOUR EMAIL]
+Support server: https://discord.gg/wjS5ew38Gf
+Email: ckog4684@gmail.com 
