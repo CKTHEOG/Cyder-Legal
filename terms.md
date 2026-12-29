@@ -2,7 +2,7 @@
 
 Effective date: December 29, 2026
 
-These terms apply when you add or use Cyder, a Discord bot run by **[YOUR NAME]** ("we"). If you do not agree, do not use Cyder.
+These terms apply when you add or use Cyder, a Discord bot run by **CKTHEOG** ("we"). If you do not agree, do not use Cyder.
 
 ## Using Cyder
 
@@ -42,5 +42,5 @@ We may update these terms. Continuing to use Cyder means you accept the latest v
 
 ## Contact
 
-Support server: [SUPPORT SERVER LINK]
-Email: [YOUR EMAIL]
+Support server: https://discord.gg/wjS5ew38Gf
+Email: ckog4684@gmail.com
